@@ -515,3 +515,11 @@ footer{
 footer p {
     text-align: center;
 }
+
+
+
+.project-heading{
+    margin-bottom: 1rem;
+    font-weight: 600;
+    color: rgb(85, 85, 85);
+}
