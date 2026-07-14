@@ -1,0 +1,1 @@
+Developed a responsive personal portfolio website using HTML, CSS, and JavaScript. The website showcases my skills, projects, certifications, education, and contact information with a clean and user-friendly interface.
